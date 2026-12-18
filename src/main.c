@@ -19,7 +19,7 @@ int main(void) {
         attitude_apply_safety(&ctrl, &pkt);
         double torque_cmd = attitude_compute_torque(&ctrl, &pkt);
 
-        if (!telemetry_step(&pkt, torque_cmd, dt_s) || !telemetry_is_valid(&pkt)) {
+        if (!telemetry_step(&pkt, dt_s, torque_cmd) || !telemetry_is_valid(&pkt)) {
             printf("Erreur ou etat invalide a l'iteration %d\n", i);
             return 1;
         }

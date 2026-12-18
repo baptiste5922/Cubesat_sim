@@ -17,7 +17,7 @@ typedef enum {
 } FlightMode;
 
 typedef struct {
-    uint8_t timestamp_ms;
+    uint32_t timestamp_ms;
     double roll_deg;
     double pitch_deg;
     double battery_pct;
