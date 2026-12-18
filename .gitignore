@@ -1,0 +1,25 @@
+# Dossier de build
+build/
+
+# Objets, binaires et artefacts de compilation
+*.o
+*.obj
+*.out
+*.exe
+*.a
+*.so
+
+# Étapes intermédiaires de compilation (préprocesseur, assembleur)
+*.i
+*.s
+
+# Binaire généré par le Makefile
+cubesat_sim
+
+# Éditeurs / IDE
+.vscode/
+.idea/
+*.swp
+
+# macOS
+.DS_Store
